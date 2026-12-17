@@ -1,0 +1,148 @@
+[
+  {
+    "claim": {
+      "kind": "FD",
+      "lhs": [
+        "PatientID"
+      ],
+      "rhs": "PatientName"
+    },
+    "intended": true,
+    "observed_valid": true
+  },
+  {
+    "claim": {
+      "kind": "FD",
+      "lhs": [
+        "PatientID"
+      ],
+      "rhs": "ClinicCode"
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "FD",
+      "lhs": [
+        "PatientName"
+      ],
+      "rhs": "PatientID"
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "FD",
+      "lhs": [
+        "PatientID"
+      ],
+      "rhs": "VisitSlot"
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "CK",
+      "lhs": [
+        "VisitID"
+      ]
+    },
+    "intended": true,
+    "observed_valid": true
+  },
+  {
+    "claim": {
+      "kind": "CK",
+      "lhs": [
+        "PatientID",
+        "VisitSlot"
+      ]
+    },
+    "intended": true,
+    "observed_valid": true
+  },
+  {
+    "claim": {
+      "kind": "CK",
+      "lhs": [
+        "SnapshotToken"
+      ]
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "CK",
+      "lhs": [
+        "PatientID"
+      ]
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "CK",
+      "lhs": [
+        "PatientID",
+        "VisitID"
+      ]
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "PK",
+      "lhs": [
+        "VisitID"
+      ]
+    },
+    "intended": true,
+    "observed_valid": true
+  },
+  {
+    "claim": {
+      "kind": "PK",
+      "lhs": [
+        "SnapshotToken"
+      ]
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "FK",
+      "lhs": [
+        "PatientID"
+      ],
+      "child_table": "Facts",
+      "parent_table": "Entities",
+      "parent_columns": [
+        "PatientID"
+      ]
+    },
+    "intended": true,
+    "observed_valid": true
+  },
+  {
+    "claim": {
+      "kind": "FK",
+      "lhs": [
+        "PatientID"
+      ],
+      "child_table": "Facts",
+      "parent_table": "Unrelated",
+      "parent_columns": [
+        "UnrelatedCode"
+      ]
+    },
+    "intended": false,
+    "observed_valid": true
+  }
+]

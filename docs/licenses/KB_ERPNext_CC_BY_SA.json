@@ -1,0 +1,542 @@
+[
+  {
+    "passage": {
+      "id": "b20-mfg-01",
+      "source": "https://docs.frappe.io/erpnext/bill-of-materials",
+      "publisher": "Frappe ERPNext",
+      "section": "Components",
+      "domain": "manufacturing",
+      "text": "In ERPNext, a bill of materials associates a manufactured item with the quantities of its required components and intermediate assemblies.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/bill-of-materials",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-02",
+      "source": "https://docs.frappe.io/erpnext/bill-of-materials",
+      "publisher": "Frappe ERPNext",
+      "section": "Nested assemblies",
+      "domain": "manufacturing",
+      "text": "An intermediate assembly can reference its own bill of materials, allowing ERPNext to represent a product through multiple component levels.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/bill-of-materials",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-03",
+      "source": "https://docs.frappe.io/erpnext/bill-of-materials",
+      "publisher": "Frappe ERPNext",
+      "section": "Revision",
+      "domain": "manufacturing",
+      "text": "ERPNext prevents editing a submitted bill of materials; replacement involves creating and submitting a separate document after cancellation.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/bill-of-materials",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-04",
+      "source": "https://docs.frappe.io/erpnext/bill-of-materials",
+      "publisher": "Frappe ERPNext",
+      "section": "Component warehouse",
+      "domain": "manufacturing",
+      "text": "A component entry in an ERPNext bill of materials can specify the warehouse from which that component is sourced.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/bill-of-materials",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-05",
+      "source": "https://docs.frappe.io/erpnext/bill-of-materials",
+      "publisher": "Frappe ERPNext",
+      "section": "Operation costing",
+      "domain": "manufacturing",
+      "text": "ERPNext manufacturing operation costs use the hourly rate, duration and batch size recorded for the operation.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/bill-of-materials",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-06",
+      "source": "https://docs.frappe.io/erpnext/bill-of-materials",
+      "publisher": "Frappe ERPNext",
+      "section": "Inventory location",
+      "domain": "manufacturing",
+      "text": "ERPNext distinguishes workstations used for scheduling and costing from warehouses used to account for component inventory.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/bill-of-materials",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-07",
+      "source": "https://docs.frappe.io/erpnext/bill-of-materials",
+      "publisher": "Frappe ERPNext",
+      "section": "Operation outputs",
+      "domain": "manufacturing",
+      "text": "For staged production in ERPNext, individual operations can specify an output item, output quantity and their own required inputs.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/bill-of-materials",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-08",
+      "source": "https://docs.frappe.io/erpnext/work-order",
+      "publisher": "Frappe ERPNext",
+      "section": "Order quantity",
+      "domain": "manufacturing",
+      "text": "An ERPNext work order specifies the item to manufacture and the intended production quantity, using a selected bill of materials.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/work-order",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-09",
+      "source": "https://docs.frappe.io/erpnext/work-order",
+      "publisher": "Frappe ERPNext",
+      "section": "BOM selection",
+      "domain": "manufacturing",
+      "text": "The default bill of materials for a manufactured item can be replaced with another selection when preparing an ERPNext work order.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/work-order",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-10",
+      "source": "https://docs.frappe.io/erpnext/work-order",
+      "publisher": "Frappe ERPNext",
+      "section": "Actual costs",
+      "domain": "manufacturing",
+      "text": "ERPNext obtains actual operation costs for a work order from job cards rather than relying solely on the planned operation cost.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/work-order",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-11",
+      "source": "https://docs.frappe.io/erpnext/work-order",
+      "publisher": "Frappe ERPNext",
+      "section": "Additional costs",
+      "domain": "manufacturing",
+      "text": "ERPNext combines actual operating expenditure and separately entered additional expenses to determine total operating cost for a work order.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/work-order",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-12",
+      "source": "https://docs.frappe.io/erpnext/work-order",
+      "publisher": "Frappe ERPNext",
+      "section": "Material transfer",
+      "domain": "manufacturing",
+      "text": "A submitted stock entry for manufacturing material transfer updates the corresponding transferred quantity recorded against an ERPNext work order.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/work-order",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-13",
+      "source": "https://docs.frappe.io/erpnext/work-order",
+      "publisher": "Frappe ERPNext",
+      "section": "Material request",
+      "domain": "manufacturing",
+      "text": "An ERPNext work order originating from a material request retains information about that originating request.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/work-order",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-14",
+      "source": "https://docs.frappe.io/erpnext/job-card",
+      "publisher": "Frappe ERPNext",
+      "section": "Operation execution",
+      "domain": "manufacturing",
+      "text": "An ERPNext job card records execution of a work order operation at an assigned workstation, providing a production tracking record.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/job-card",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-15",
+      "source": "https://docs.frappe.io/erpnext/job-card",
+      "publisher": "Frappe ERPNext",
+      "section": "Time logs",
+      "domain": "manufacturing",
+      "text": "A job card in ERPNext can contain several time log entries, each recording an interval and the quantity completed during that interval.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/job-card",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-16",
+      "source": "https://docs.frappe.io/erpnext/job-card",
+      "publisher": "Frappe ERPNext",
+      "section": "Employee assignment",
+      "domain": "manufacturing",
+      "text": "ERPNext permits additional job cards for the same operation when multiple employees participate in carrying out that operation.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/job-card",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-17",
+      "source": "https://docs.frappe.io/erpnext/job-card",
+      "publisher": "Frappe ERPNext",
+      "section": "Material request reference",
+      "domain": "manufacturing",
+      "text": "A material request generated from an ERPNext job card retains a reference to the job card that initiated the request.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/job-card",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-18",
+      "source": "https://docs.frappe.io/erpnext/job-card",
+      "publisher": "Frappe ERPNext",
+      "section": "Scrap",
+      "domain": "manufacturing",
+      "text": "ERPNext job cards can record defective or broken output as scrap items for subsequent inclusion in inventory.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/job-card",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-19",
+      "source": "https://docs.frappe.io/erpnext/job-card",
+      "publisher": "Frappe ERPNext",
+      "section": "Progress",
+      "domain": "manufacturing",
+      "text": "Completion of job cards updates the operation progress tracked within their associated ERPNext work order.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/job-card",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-20",
+      "source": "https://docs.frappe.io/erpnext/production-plan",
+      "publisher": "Frappe ERPNext",
+      "section": "Demand sources",
+      "domain": "manufacturing",
+      "text": "An ERPNext production plan can draw manufacturing demand from several sales orders or internal material requests rather than a single demand document.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/production-plan",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-21",
+      "source": "https://docs.frappe.io/erpnext/production-plan",
+      "publisher": "Frappe ERPNext",
+      "section": "Consolidation",
+      "domain": "manufacturing",
+      "text": "ERPNext production planning can consolidate items that share a bill of materials by adding their planned quantities together.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/production-plan",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-22",
+      "source": "https://docs.frappe.io/erpnext/production-plan",
+      "publisher": "Frappe ERPNext",
+      "section": "Assembly procurement",
+      "domain": "manufacturing",
+      "text": "ERPNext production planning distinguishes intermediate assemblies made internally from those subcontracted or requested for purchase through a manufacturing type.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/production-plan",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-23",
+      "source": "https://docs.frappe.io/erpnext/production-plan",
+      "publisher": "Frappe ERPNext",
+      "section": "Assembly grouping",
+      "domain": "manufacturing",
+      "text": "Combining intermediate assembly requirements in ERPNext uses matching item, warehouse, bill of materials and manufacturing type as grouping criteria.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/production-plan",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-24",
+      "source": "https://docs.frappe.io/erpnext/production-plan",
+      "publisher": "Frappe ERPNext",
+      "section": "Plan closure",
+      "domain": "manufacturing",
+      "text": "Closing an ERPNext production plan prevents creation of further work orders and material requests against that plan until reopened.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/production-plan",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-25",
+      "source": "https://docs.frappe.io/erpnext/production-plan",
+      "publisher": "Frappe ERPNext",
+      "section": "Manual planning",
+      "domain": "manufacturing",
+      "text": "ERPNext also permits manually selected production items in a production plan without requiring an originating sales order or material request.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/production-plan",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-26",
+      "source": "https://docs.frappe.io/erpnext/discrete-manufacturing",
+      "publisher": "Frappe ERPNext",
+      "section": "Subcontracting",
+      "domain": "manufacturing",
+      "text": "In ERPNext discrete manufacturing, a subcontracted operation can involve a supplier, a service item and a warehouse holding materials sent to the supplier.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/discrete-manufacturing",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-28",
+      "source": "https://docs.frappe.io/erpnext/process-manufacturing",
+      "publisher": "Frappe ERPNext",
+      "section": "Partial output",
+      "domain": "manufacturing",
+      "text": "ERPNext process manufacturing permits part of an operation output to advance while the remaining quantity waits for another lot.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/process-manufacturing",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-29",
+      "source": "https://docs.frappe.io/erpnext/process-manufacturing",
+      "publisher": "Frappe ERPNext",
+      "section": "Quality reading",
+      "domain": "manufacturing",
+      "text": "An ERPNext process operation that requires a quality reading can block output recording when the measurement falls outside the permitted range.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/process-manufacturing",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-30",
+      "source": "https://docs.frappe.io/erpnext/process-manufacturing",
+      "publisher": "Frappe ERPNext",
+      "section": "Downtime",
+      "domain": "manufacturing",
+      "text": "ERPNext process manufacturing records a downtime entry with the reason for a machine stoppage when the machine is restarted.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/process-manufacturing",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  },
+  {
+    "passage": {
+      "id": "b20-mfg-31",
+      "source": "https://docs.frappe.io/erpnext/process-manufacturing",
+      "publisher": "Frappe ERPNext",
+      "section": "Batch repeat",
+      "domain": "manufacturing",
+      "text": "Repeating a production batch in ERPNext process manufacturing creates another work order using the same bill of materials.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Frappe Technologies Pvt Ltd and contributors",
+    "comparison_url": "https://docs.frappe.io/erpnext/process-manufacturing",
+    "modifications": "Existing SchemaLens paraphrase; project design advice is interpretation"
+  }
+]

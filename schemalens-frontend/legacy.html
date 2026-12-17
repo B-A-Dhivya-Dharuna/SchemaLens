@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SchemaLens</title>
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<div class="app">
+<nav class="side" id="nav" aria-label="Pipeline"></nav>
+<div style="min-width:0">
+<header class="top">
+<div class="pillbar"><span id="mode" class="chip info"></span><strong id="dsn">dataset</strong><span class="chip info" id="dsv">v1</span></div>
+<div class="pillbar">
+<span class="row" id="wbox" style="gap:12px;flex-wrap:nowrap"><label for="w">Statistical weight <b id="wv"></b>%</label><input id="w" type="range" min="0" max="100" step="5" style="width:140px"></span><span class="sub" id="fnote" hidden style="margin:0">Fusion scores pending</span>
+<span><span id="ovl">Overall</span> <b id="ov" class="chip ok"></b></span>
+<button class="btn" data-act="theme" style="min-height:36px">Theme</button>
+</div>
+</header>
+<main id="view" tabindex="-1" aria-busy="true"><div class="card" role="status">Loading workspace…</div></main>
+</div>
+</div>
+<div id="toast" role="status"></div>
+<div id="tt" role="tooltip"></div>
+<script src="src/config.js"></script>
+<script src="src/api/mockApi.js"></script>
+<script src="src/api/httpApi.js"></script>
+<script src="src/api/index.js"></script>
+<script src="src/ui/state.js"></script>
+<script src="src/ui/views.js"></script>
+<script src="src/ui/tooltip.js"></script>
+<script src="src/ui/app.js"></script>
+</body>
+</html>

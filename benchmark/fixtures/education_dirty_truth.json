@@ -1,0 +1,148 @@
+[
+  {
+    "claim": {
+      "kind": "FD",
+      "lhs": [
+        "CourseID"
+      ],
+      "rhs": "CourseName"
+    },
+    "intended": true,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "FD",
+      "lhs": [
+        "CourseID"
+      ],
+      "rhs": "CampusCode"
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "FD",
+      "lhs": [
+        "CourseName"
+      ],
+      "rhs": "CourseID"
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "FD",
+      "lhs": [
+        "CourseID"
+      ],
+      "rhs": "StudentSlot"
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "CK",
+      "lhs": [
+        "EnrollmentID"
+      ]
+    },
+    "intended": true,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "CK",
+      "lhs": [
+        "CourseID",
+        "StudentSlot"
+      ]
+    },
+    "intended": true,
+    "observed_valid": true
+  },
+  {
+    "claim": {
+      "kind": "CK",
+      "lhs": [
+        "SnapshotToken"
+      ]
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "CK",
+      "lhs": [
+        "CourseID"
+      ]
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "CK",
+      "lhs": [
+        "CourseID",
+        "EnrollmentID"
+      ]
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "PK",
+      "lhs": [
+        "EnrollmentID"
+      ]
+    },
+    "intended": true,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "PK",
+      "lhs": [
+        "SnapshotToken"
+      ]
+    },
+    "intended": false,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "FK",
+      "lhs": [
+        "CourseID"
+      ],
+      "child_table": "Facts",
+      "parent_table": "Entities",
+      "parent_columns": [
+        "CourseID"
+      ]
+    },
+    "intended": true,
+    "observed_valid": false
+  },
+  {
+    "claim": {
+      "kind": "FK",
+      "lhs": [
+        "CourseID"
+      ],
+      "child_table": "Facts",
+      "parent_table": "Unrelated",
+      "parent_columns": [
+        "UnrelatedCode"
+      ]
+    },
+    "intended": false,
+    "observed_valid": false
+  }
+]

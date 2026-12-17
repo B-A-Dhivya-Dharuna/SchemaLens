@@ -1,0 +1,10 @@
+[
+  {
+    "id": "synthetic-example-only",
+    "scope": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "source": "Synthetic documentation example; not actual domain evidence",
+    "statement": "In an illustrative department registry, each department identifier determines exactly one department name.",
+    "verdict": "support",
+    "claim": {"kind": "FD", "lhs": ["Department_ID"], "rhs": "Department_Name"}
+  }
+]

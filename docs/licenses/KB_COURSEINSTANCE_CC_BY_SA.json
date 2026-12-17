@@ -1,0 +1,159 @@
+[
+  {
+    "passage": {
+      "id": "schema-course-instance",
+      "source": "https://schema.org/CourseInstance",
+      "publisher": "Schema.org",
+      "section": "CourseInstance definition",
+      "domain": "education",
+      "text": "A course can have distinct offerings differentiated by time, location, delivery mode or student section.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-03"
+    },
+    "attribution": "Schema.org sponsors and contributors",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "SchemaLens paraphrase; no publisher endorsement"
+  },
+  {
+    "passage": {
+      "id": "schema-course-instructor",
+      "source": "https://schema.org/CourseInstance",
+      "publisher": "Schema.org",
+      "section": "instructor property",
+      "domain": "education",
+      "text": "An instructor is a person assigned to teach or assist with a particular course instance.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-03"
+    },
+    "attribution": "Schema.org sponsors and contributors",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "SchemaLens paraphrase; no publisher endorsement"
+  },
+  {
+    "passage": {
+      "id": "inc3-course-schedule",
+      "source": "https://schema.org/CourseInstance",
+      "publisher": "Schema.org",
+      "section": "CourseInstance properties",
+      "domain": "education",
+      "text": "A CourseInstance may describe its duration and pace using a Schedule entity.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-03"
+    },
+    "attribution": "Schema.org sponsors and contributors",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "SchemaLens paraphrase; no publisher endorsement"
+  },
+  {
+    "passage": {
+      "id": "inc3-course-workload",
+      "source": "https://schema.org/CourseInstance",
+      "publisher": "Schema.org",
+      "section": "CourseInstance properties",
+      "domain": "education",
+      "text": "Course workload can distinguish expected lecture, laboratory and independent study time.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-03"
+    },
+    "attribution": "Schema.org sponsors and contributors",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "SchemaLens paraphrase; no publisher endorsement"
+  },
+  {
+    "passage": {
+      "id": "inc3-course-mode",
+      "source": "https://schema.org/CourseInstance",
+      "publisher": "Schema.org",
+      "section": "CourseInstance properties",
+      "domain": "education",
+      "text": "Course delivery mode may be represented by text or a controlled vocabulary URL.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-03"
+    },
+    "attribution": "Schema.org sponsors and contributors",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "SchemaLens paraphrase; no publisher endorsement"
+  },
+  {
+    "passage": {
+      "id": "b16-edu-capacity",
+      "source": "https://schema.org/CourseInstance",
+      "publisher": "Schema.org",
+      "section": "CourseInstance",
+      "domain": "education",
+      "text": "Course offerings inherit event properties that distinguish overall attendance capacity from physical and virtual attendance limits.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16",
+      "design_advice": "Keep capacity attributes separate when the dataset distinguishes delivery channels."
+    },
+    "attribution": "Schema.org sponsors and contributors",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "SchemaLens paraphrase; no publisher endorsement"
+  },
+  {
+    "passage": {
+      "id": "b16-edu-reschedule",
+      "source": "https://schema.org/CourseInstance",
+      "publisher": "Schema.org",
+      "section": "CourseInstance",
+      "domain": "education",
+      "text": "An offering described as an event can retain its former scheduled start date when rescheduled, separately from the replacement start date.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16",
+      "design_advice": "Consider a schedule history table if repeated changes must be retained."
+    },
+    "attribution": "Schema.org sponsors and contributors",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "SchemaLens paraphrase; no publisher endorsement"
+  },
+  {
+    "passage": {
+      "id": "b16-edu-location",
+      "source": "https://schema.org/CourseInstance",
+      "publisher": "Schema.org",
+      "section": "CourseInstance",
+      "domain": "education",
+      "text": "An offering can describe its venue through a physical place, postal address, free text or a virtual location.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16",
+      "design_advice": "Do not assume every offering has a physical classroom."
+    },
+    "attribution": "Schema.org sponsors and contributors",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "SchemaLens paraphrase; no publisher endorsement"
+  },
+  {
+    "passage": {
+      "id": "b16-edu-status",
+      "source": "https://schema.org/CourseInstance",
+      "publisher": "Schema.org",
+      "section": "CourseInstance",
+      "domain": "education",
+      "text": "The inherited event status property allows a course offering to indicate cancellation or rescheduling independently of the course definition.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16",
+      "design_advice": "Store offering status at the instance level when supported by the data."
+    },
+    "attribution": "Schema.org sponsors and contributors",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "SchemaLens paraphrase; no publisher endorsement"
+  }
+]

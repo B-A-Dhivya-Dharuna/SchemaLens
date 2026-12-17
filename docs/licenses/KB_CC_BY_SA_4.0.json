@@ -1,0 +1,1190 @@
+[
+  {
+    "passage": {
+      "id": "nf-2nf-whole-key",
+      "source": "https://en.wikipedia.org/wiki/Second_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition",
+      "domain": "database",
+      "text": "Second normal form excludes partial dependencies of non-prime attributes on candidate keys, including alternate composite keys rather than just the selected primary key.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Second_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Second_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "nf-3nf-only-key",
+      "source": "https://en.wikipedia.org/wiki/Third_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition of third normal form",
+      "domain": "database",
+      "text": "Third normal form permits a nontrivial dependency with a nonsuperkey determinant when its single dependent attribute belongs to some candidate key. This is more precise than checking only the chosen primary key.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Third_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Third_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "nf-bcnf-superkey",
+      "source": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition",
+      "domain": "database",
+      "text": "BCNF tests each nontrivial implied functional dependency: its determinant must identify the whole row, rather than only a proper subset of attributes.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "nf-4nf-mvd",
+      "source": "https://en.wikipedia.org/wiki/Fourth_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition",
+      "domain": "database",
+      "text": "Fourth normal form requires every nontrivial multivalued dependency to have a superkey determinant. A relation may satisfy BCNF yet violate this stronger condition.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Fourth_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Fourth_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "nf-5nf-join",
+      "source": "https://en.wikipedia.org/wiki/Fifth_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition",
+      "domain": "database",
+      "text": "Fifth normal form (projection–join normal form) requires that nontrivial join dependencies be consequences of candidate keys; it addresses decompositions beyond the binary MVD case.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Fifth_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Fifth_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "nf-cumulative",
+      "source": "https://en.wikipedia.org/wiki/Database_normalization",
+      "publisher": "Wikipedia contributors",
+      "section": "Normal forms",
+      "domain": "database",
+      "text": "The conventional normalization hierarchy places BCNF above 3NF and 4NF above BCNF. Passing a weaker normal form does not establish the stronger form.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Database_normalization (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Database_normalization",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "nf-other-forms",
+      "source": "https://en.wikipedia.org/wiki/Database_normalization",
+      "publisher": "Wikipedia contributors",
+      "section": "Normal forms; project scope implication",
+      "domain": "database",
+      "text": "Normalization literature also includes sixth normal form and domain-key normal form. A system claiming only 3NF or BCNF analysis should not imply support for those additional forms.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Database_normalization (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Database_normalization",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "fd-superkey-determines-all",
+      "source": "https://en.wikipedia.org/wiki/Superkey",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition",
+      "domain": "database",
+      "text": "A superkey determines every attribute of its relation. If S is a superkey, adding another attribute to S cannot destroy that property.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Superkey (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Superkey",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "nf-2nf-decompose",
+      "source": "https://en.wikipedia.org/wiki/Second_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "2NF definition; original conditional decomposition",
+      "domain": "database",
+      "text": "Suppose the only candidate key of Line(Order, Product, ProductName, Qty) is (Order,Product) and Product → ProductName. Move the product name to a product relation and retain Product in Line as a reference.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Second_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Second_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "nf-redundancy-tradeoff",
+      "source": "https://en.wikipedia.org/wiki/Database_normalization",
+      "publisher": "Wikipedia contributors",
+      "section": "Objectives of normalization; original design implication",
+      "domain": "database",
+      "text": "Decomposition can reduce duplicated facts but increase the number of joins needed to retrieve related information. The logical design and performance decisions should be evaluated separately.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Database_normalization (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Database_normalization",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "er-superkey-candidate",
+      "source": "https://en.wikipedia.org/wiki/Candidate_key",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition",
+      "domain": "database",
+      "text": "Candidate key minimality means no proper subset remains a superkey; it does not mean every candidate key has the same number of attributes.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Candidate_key (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Candidate_key",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "er-stable-key",
+      "source": "https://en.wikipedia.org/wiki/Candidate_key",
+      "publisher": "Wikipedia contributors",
+      "section": "Candidate and primary key distinction; original design example",
+      "domain": "database",
+      "text": "If both an immutable asset number and a changeable serial label are declared unique and complete, both may qualify as candidate keys. Stability can guide which is selected as primary.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Candidate_key (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Candidate_key",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "er-weak-entity-lacks-pk",
+      "source": "https://en.wikipedia.org/wiki/Weak_entity",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition; original example",
+      "domain": "database",
+      "text": "A locally identifying discriminator, such as a room number unique only within a building, is not sufficient by itself to identify every weak entity across all owners.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Weak_entity (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Weak_entity",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "er-participation-min-max",
+      "source": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+      "publisher": "Wikipedia contributors",
+      "section": "Cardinality and participation",
+      "domain": "database",
+      "text": "Minimum cardinality zero permits an entity to exist without an associated row. Maximum cardinality one limits it to at most one associated row.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "er-crows-foot",
+      "source": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+      "publisher": "Wikipedia contributors",
+      "section": "Crow’s foot notation",
+      "domain": "database",
+      "text": "In crow’s-foot notation, a branching end represents many, while a circle marks optional participation. The notation describes intended rules rather than sample frequency.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "er-fan-trap",
+      "source": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+      "publisher": "Wikipedia contributors",
+      "section": "ER modelling problems; original example",
+      "domain": "database",
+      "text": "If departments connect independently to employees and projects, the path employee–department–project does not reveal which employee actually works on a project. This is an example of a fan trap.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "er-chasm-trap",
+      "source": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+      "publisher": "Wikipedia contributors",
+      "section": "ER modelling problems: chasm trap",
+      "domain": "database",
+      "text": "An optional relationship in a chain can leave some instances without a path to the last entity even when the diagram visually suggests connectivity.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "er-binary-degree",
+      "source": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+      "publisher": "Wikipedia contributors",
+      "section": "Relationship types and cardinality",
+      "domain": "database",
+      "text": "A binary relationship connects two entity types. Relationship degree counts participating types, whereas cardinality counts allowed related occurrences.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-fd-instance-limit",
+      "source": "https://en.wikipedia.org/wiki/Functional_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition; original logical consequence",
+      "domain": "database",
+      "text": "A pair of rows sharing a determinant but disagreeing on the dependent refutes an exact functional dependency. Agreement in one sample does not establish that every permitted relation must satisfy it.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Functional_dependency (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Functional_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-fd-implied",
+      "source": "https://en.wikipedia.org/wiki/Functional_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "Closure; original worked example",
+      "domain": "database",
+      "text": "Given the declared dependencies asset ID → model and model → manufacturer, asset ID → manufacturer follows even when the final dependency was not listed separately.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Functional_dependency (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Functional_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-armstrong-derived-rules",
+      "source": "https://en.wikipedia.org/wiki/Functional_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "Armstrong inference; original example",
+      "domain": "database",
+      "text": "Under declared dependencies A → B and BC → D, AC → D follows by augmenting the first rule with C and applying transitivity. The inference uses the rule set, not a correlation measured from samples.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Functional_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-fd-directional",
+      "source": "https://en.wikipedia.org/wiki/Functional_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition; original conditional example",
+      "domain": "database",
+      "text": "The dependency postcode → district would not entail district → postcode. Several postal codes could belong to the same district without violating the first dependency.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Functional_dependency (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Functional_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-fd-closure-set",
+      "source": "https://en.wikipedia.org/wiki/Functional_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "Closure of functional dependency",
+      "domain": "database",
+      "text": "The closure of a dependency set includes every dependency logically entailed by that set, not just the dependencies explicitly supplied.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Functional_dependency (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Functional_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-attr-closure",
+      "source": "https://en.wikipedia.org/wiki/Functional_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "Closure of a set of attributes; inference procedure",
+      "domain": "database",
+      "text": "Starting with an attribute set X, repeatedly add the right side of a declared dependency whenever its determinant is already present. At the fixed point the result is the attribute closure.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Functional_dependency (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Functional_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-cover-purpose",
+      "source": "https://en.wikipedia.org/wiki/Canonical_cover",
+      "publisher": "Wikipedia contributors",
+      "section": "Introduction",
+      "domain": "database",
+      "text": "Replacing a functional dependency collection by an equivalent cover preserves its logical consequences; a smaller rule collection can therefore express the same constraints.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Canonical_cover (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Canonical_cover",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-cover-properties",
+      "source": "https://en.wikipedia.org/wiki/Canonical_cover",
+      "publisher": "Wikipedia contributors",
+      "section": "Algorithm and extraneous attributes",
+      "domain": "database",
+      "text": "A canonical cover combines dependencies with the same determinant and removes unnecessary attributes while preserving equivalence. A singleton-right-side minimal cover is another convention; the representation should be stated.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Canonical_cover (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Canonical_cover",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-cover-extraneous",
+      "source": "https://en.wikipedia.org/wiki/Canonical_cover",
+      "publisher": "Wikipedia contributors",
+      "section": "Extraneous determinant attributes",
+      "domain": "database",
+      "text": "For a candidate attribute B on the left of AB → C, compute the closure of A under the original rules. If C is already included, B can be removed from that determinant.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Canonical_cover (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Canonical_cover",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-cover-procedure",
+      "source": "https://en.wikipedia.org/wiki/Canonical_cover",
+      "publisher": "Wikipedia contributors",
+      "section": "Canonical cover definition; original validation implication",
+      "domain": "database",
+      "text": "After simplifying a dependency set, compare its logical implications to the original in both directions. An apparently smaller cover is incorrect if a formerly implied rule can no longer be derived.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Canonical_cover (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Canonical_cover",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-superkey-fd-def",
+      "source": "https://en.wikipedia.org/wiki/Superkey",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition; original worked example",
+      "domain": "database",
+      "text": "Under F = {A → B, B → C}, A determines all of R(A,B,C). It is a candidate key if the empty set does not determine the whole relation; AB is then a nonminimal superkey.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Superkey (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Superkey",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-superkey-lossless-join",
+      "source": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+      "publisher": "Wikipedia contributors",
+      "section": "Criteria",
+      "domain": "database",
+      "text": "For a binary split of R into U and V, a sufficient and necessary FD-based lossless condition is that U ∩ V determine U or determine V under the declared dependencies.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Lossless_join_decomposition (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-sql-assertion-fd",
+      "source": "https://en.wikipedia.org/wiki/Functional_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "definition; original example",
+      "domain": "database",
+      "text": "A diagnostic query for X → Y can group by X and identify groups with more than one distinct Y, provided the null policy is defined. An empty violation result verifies only the inspected relation.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Functional_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-fd-redundancy-detect",
+      "source": "https://en.wikipedia.org/wiki/Functional_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "Functional dependencies and normalization; original example",
+      "domain": "database",
+      "text": "If department code determines department label but is not a superkey of an employee table, the label can be repeated for many employee rows. This is redundancy caused by a functional dependency.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Functional_dependency (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Functional_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-bcnf-key-constraints-only",
+      "source": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition; original worked example",
+      "domain": "database",
+      "text": "For R(A,B,C) with A → B and A → C as the only generating rules, A is a key and every nontrivial implied dependency has a superkey determinant. This relation meets BCNF.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-bcnf-no-inferable-fields",
+      "source": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "BCNF criterion; original example",
+      "domain": "database",
+      "text": "Given a relation (A,B,C) with only A → B and key AC, the dependency is a BCNF violation even when the current data happens to contain no repeated A. The normal-form test is based on declared constraints.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-3nf-definition",
+      "source": "https://en.wikipedia.org/wiki/Third_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition",
+      "domain": "database",
+      "text": "A 3NF check must consider implied dependencies as well as listed dependencies. For X → A with A outside X, the condition is that X be a superkey or A be prime.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Third_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Third_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-3nf-key-minimality",
+      "source": "https://en.wikipedia.org/wiki/Third_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "Prime-attribute exception; original worked example",
+      "domain": "database",
+      "text": "Let F = {AB → C, C → B} on R(A,B,C). AB and AC are candidate keys. C → B passes 3NF because B is prime but violates BCNF because C does not determine A.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Third_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Third_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-3nf-violation-kinds",
+      "source": "https://en.wikipedia.org/wiki/Third_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition; original worked example",
+      "domain": "database",
+      "text": "For R(A,B,C) with A → B and B → C and no other assumptions, A is a candidate key and B → C violates 3NF: B is not a superkey and C is not a prime attribute.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Third_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Third_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-3nf-residual-redundancy",
+      "source": "https://en.wikipedia.org/wiki/Third_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition and BCNF comparison",
+      "domain": "database",
+      "text": "A relation may meet 3NF yet repeat a prime attribute determined by a nonsuperkey. The prime-attribute exception explains why 3NF is weaker than BCNF.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Third_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Third_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-decomp-definition",
+      "source": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition",
+      "domain": "database",
+      "text": "Decomposition takes projections of a relation onto smaller attribute sets whose union covers the original schema; reconstructability requires more than covering all columns.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Lossless_join_decomposition (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-lossless-definition",
+      "source": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition",
+      "domain": "database",
+      "text": "Lossless join means that joining the projections recovers exactly the original relation for every legal instance, not merely that all original tuples are present.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Lossless_join_decomposition (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-lossless-test",
+      "source": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+      "publisher": "Wikipedia contributors",
+      "section": "Criteria; original worked example",
+      "domain": "database",
+      "text": "For R(A,B,C) with B → C, the split AB and BC shares B, which determines the entire BC projection; the FD therefore guarantees losslessness.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Lossless_join_decomposition (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-lossless-rule",
+      "source": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+      "publisher": "Wikipedia contributors",
+      "section": "binary decomposition criterion; original example",
+      "domain": "database",
+      "text": "For R(A,B,C,D) with A → BC, splitting into ABC and AD is lossless under the declared dependency: their shared attribute A determines the ABC component.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-dep-pres-definition",
+      "source": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "dependency preservation; original example",
+      "domain": "database",
+      "text": "A decomposition that can enforce its projected rules independently is useful only if those rules imply the original dependencies. Lossless reconstruction and local enforceability are separate tests.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-dep-pres-closure",
+      "source": "https://en.wikipedia.org/wiki/Functional_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "attribute closure; original example",
+      "domain": "database",
+      "text": "If F contains A → B and B → C, then A → C belongs to F's closure and can be projected onto AC, even though the original list contains no rule written A → C.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Functional_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-bcnf-decomp-algorithm",
+      "source": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "BCNF decomposition; original example",
+      "domain": "database",
+      "text": "For ABCD with A → B and A not a superkey, a lossless BCNF step separates AB from ACD. Inspect each resulting component for any remaining nontrivial dependency whose determinant is not a superkey.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-bcnf-order-matters",
+      "source": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "decomposition; original example",
+      "domain": "database",
+      "text": "With dependencies A → B and B → C on ABCD, splitting first on A → B versus first on B → C can create different intermediate schemas. Evaluate final schemas rather than assuming a single decomposition sequence.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-bcnf-not-preserving",
+      "source": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "BCNF and dependency preservation",
+      "domain": "database",
+      "text": "A lossless BCNF decomposition is not necessarily dependency preserving. Local constraints in the components may be insufficient to enforce a rule over attributes now separated.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-3nf-always-possible",
+      "source": "https://en.wikipedia.org/wiki/Third_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "dependency-preserving synthesis",
+      "domain": "database",
+      "text": "Third-normal-form synthesis can provide a lossless, dependency-preserving decomposition for functional dependencies. This is not a guarantee that every arbitrary decomposition into 3NF has those properties.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Third_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-min-cover-definition",
+      "source": "https://en.wikipedia.org/wiki/Canonical_cover",
+      "publisher": "Wikipedia contributors",
+      "section": "Canonical cover example; original example",
+      "domain": "database",
+      "text": "For F = {P → Q, Q → S, P → S}, the last dependency can be discarded because the first two imply it. The cover still entails the removed dependency.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Canonical_cover (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Canonical_cover",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-normalization-guidance",
+      "source": "https://en.wikipedia.org/wiki/Third_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "3NF and BCNF distinction; original example",
+      "domain": "database",
+      "text": "A designer may retain a 3NF relation instead of a BCNF decomposition when preserving declared constraints locally is more important than eliminating every BCNF violation. Record that choice as a design trade-off.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Third_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-mvd-definition",
+      "source": "https://en.wikipedia.org/wiki/Multivalued_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "Formal definition",
+      "domain": "database",
+      "text": "A multivalued dependency X ↠ Y requires that for a fixed X, permitted Y values combine independently with the remaining attributes Z. It does not require Y to have just one value.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Multivalued_dependency (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Multivalued_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-mvd-fd-symmetry",
+      "source": "https://en.wikipedia.org/wiki/Multivalued_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "Properties; complementation",
+      "domain": "database",
+      "text": "For disjoint X,Y,Z that cover the relation, X ↠ Y holds exactly when X ↠ Z holds. The complement of the multivalued dependency describes the other independent set.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Multivalued_dependency (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Multivalued_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-mvd-lossless-iff",
+      "source": "https://en.wikipedia.org/wiki/Multivalued_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "Formal definition and properties",
+      "domain": "database",
+      "text": "Under the multivalued dependency X ↠ Y with remaining attributes Z, projections XY and XZ can be joined without inventing tuples. The dependency expresses the independence needed for this split.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Multivalued_dependency (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Multivalued_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-heath-converse-fails",
+      "source": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+      "publisher": "Wikipedia contributors",
+      "section": "lossless join; original counterexample",
+      "domain": "database",
+      "text": "The two rows (a,b1,c1) and (a,b2,c1) reconstruct exactly from AB and AC although A does not determine B in that instance. Sample reconstruction does not prove the dependency used to justify a decomposition.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-mvd-independent-facts",
+      "source": "https://en.wikipedia.org/wiki/Multivalued_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "Example; original conditional example",
+      "domain": "database",
+      "text": "If a laboratory has independent lists of instruments and authorized researchers, recording every instrument–researcher pair repeats both lists. Separate laboratory–instrument and laboratory–researcher relations express independence.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Multivalued_dependency (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Multivalued_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-4nf-definition",
+      "source": "https://en.wikipedia.org/wiki/Fourth_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition",
+      "domain": "database",
+      "text": "An MVD X ↠ Y is trivial if Y is contained in X or if X and Y together cover the relation. Only nontrivial MVDs with nonsuperkey determinants violate 4NF.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Fourth_normal_form (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Fourth_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-nf-containment",
+      "source": "https://en.wikipedia.org/wiki/Database_normalization",
+      "publisher": "Wikipedia contributors",
+      "section": "normal forms",
+      "domain": "database",
+      "text": "The usual hierarchy of relational normal forms places BCNF above 3NF, and 4NF above BCNF. Satisfying a stronger form implies the weaker requirements under their standard definitions.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Database_normalization",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-nf-comparison-table",
+      "source": "https://en.wikipedia.org/wiki/Database_normalization",
+      "publisher": "Wikipedia contributors",
+      "section": "normal forms; original example",
+      "domain": "database",
+      "text": "A table may have no nontrivial functional dependency with a non-superkey determinant yet store independent combinations of two repeating facts. Test multivalued dependencies before concluding that BCNF removes every kind of redundancy.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Database_normalization",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-general-decomposition-method",
+      "source": "https://en.wikipedia.org/wiki/Database_normalization",
+      "publisher": "Wikipedia contributors",
+      "section": "4NF and multivalued dependencies; original example",
+      "domain": "database",
+      "text": "If a project has independent sets of approved languages and supported platforms, their full Cartesian combinations cause repetition. Under the declared multivalued dependencies, separate project-language and project-platform relations avoid that product.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Database_normalization",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-chase-lossless-test",
+      "source": "https://en.wikipedia.org/wiki/Chase_(database)",
+      "publisher": "Wikipedia contributors",
+      "section": "lossless join test",
+      "domain": "database",
+      "text": "A chase test for lossless decomposition uses a tableau with one row per component and distinguished symbols for attributes present there. Applying the dependencies can identify symbols; an entirely distinguished row demonstrates losslessness under those rules.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Chase_(database)",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-lossy-spurious-rows",
+      "source": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+      "publisher": "Wikipedia contributors",
+      "section": "Example; original counterexample",
+      "domain": "database",
+      "text": "With only rows (a,b1,c1) and (a,b2,c2), projections on AB and AC join to four tuples because A alone does not distinguish the two associations. Two of the joined tuples are spurious.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Lossless_join_decomposition (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-fd-projection-definition",
+      "source": "https://en.wikipedia.org/wiki/Functional_dependency",
+      "publisher": "Wikipedia contributors",
+      "section": "attribute closure; original example",
+      "domain": "database",
+      "text": "When projecting F onto a subset S, consider determinants within S and the attributes from S in their closures under the complete F. Dependencies implied via attributes outside S can still belong to the projection.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Functional_dependency",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-dep-pres-closure-test",
+      "source": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "dependency preservation; original example",
+      "domain": "database",
+      "text": "If the only original rules on ABC are A → B and B → C, projections onto AB and AC include A → B and A → C. Their union does not imply B → C, so that decomposition does not preserve all original dependencies.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-decomp-lossless-required",
+      "source": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+      "publisher": "Wikipedia contributors",
+      "section": "Definition; original validation implication",
+      "domain": "database",
+      "text": "Before replacing a table with projected relations, test whether joining them adds false associations. Checking only row counts of the projections cannot establish a lossless decomposition.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; https://en.wikipedia.org/wiki/Lossless_join_decomposition (article history); independently worded adaptation",
+    "comparison_url": "https://en.wikipedia.org/wiki/Lossless_join_decomposition",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-3nf-synthesis-steps",
+      "source": "https://en.wikipedia.org/wiki/Third_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "synthesis algorithm; original example",
+      "domain": "database",
+      "text": "For F = {A → B, B → C} on ABCD, synthesis can create AB and BC, then add AD because neither contains a key for the original relation. The extra key-containing relation supports lossless reconstruction.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Third_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  },
+  {
+    "passage": {
+      "id": "c8-bcnf-closure-step",
+      "source": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+      "publisher": "Wikipedia contributors",
+      "section": "BCNF decomposition; original example",
+      "domain": "database",
+      "text": "If A closes to ABC in relation ABCD and A is not a superkey, ABC and AD form a lossless decomposition. The components still need their own normal-form checks; the closure step does not guarantee dependency preservation.",
+      "text_kind": "original_worked_example",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-18"
+    },
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Wikipedia contributors; article history at source URL; independent adaptation/example",
+    "comparison_url": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form",
+    "modifications": "Independent wording or conditional example; see source_reviews.json"
+  }
+]

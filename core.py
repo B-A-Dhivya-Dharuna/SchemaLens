@@ -8,7 +8,7 @@ def profile(df):
             "column": col,
             "null_rate": df[col].isna().mean(),
             "distinct": df[col].nunique(),
-            "uniqueness": df[col].nunique() / len(df),
+            "uniqueness": df[col].nunique() / max(len(df), 1),
         })
     return pd.DataFrame(out)
 

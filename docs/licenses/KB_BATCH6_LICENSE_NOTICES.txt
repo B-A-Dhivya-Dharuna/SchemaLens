@@ -1,0 +1,17 @@
+Batch 6: source notices and reuse screening (AI-assisted; not independent legal certification)
+
+Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or document includes material copied from or derived from The Organization Ontology (https://www.w3.org/TR/vocab-org/), W3C Recommendation, and Registered Organization Vocabulary (https://www.w3.org/TR/vocab-regorg/), W3C Working Group Note.
+Original copyright holders: W3C (MIT, ERCIM, Keio, Beihang), respective publication dates (2014 and 2013). Document License 2015: https://www.w3.org/copyright/document-license-2015/. Retroactive update: https://www.w3.org/blog/2015/w3c-updates-general-document-license/.
+The passages are explanatory paraphrases accompanying schema-analysis software, not a new technical specification. No endorsement by W3C is implied. The license prohibits publication of derivatives as competing technical specifications. Review all conditions before redistribution.
+
+CDC: US Centers for Disease Control and Prevention, https://www.cdc.gov/flu/about/flu-vs-covid19.html. Agency materials reuse policy: https://www.cdc.gov/other/imagereuse.html. Four short factual paraphrases from CDC-authored text; no images or third-party material. International copyright and third-party exceptions may apply. No CDC endorsement.
+
+Microsoft and Entity Framework documentation contributors: https://learn.microsoft.com/en-us/ef/core/modeling/relationships/one-to-many. Documentation license CC BY 4.0, https://github.com/dotnet/EntityFramework.Docs/blob/main/LICENSE and https://creativecommons.org/licenses/by/4.0/. Short explanatory paraphrases, not copied code.
+
+Schema.org sponsors and contributors: five individually attributed paraphrases; terms https://schema.org/docs/terms.html, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/. See KB_BATCH6_ATTRIBUTION.csv for the exact source locators and KB_SCHEMAORG_CC_BY_SA.json for the separately licensed entries. The underlying software is not relicensed by this file.
+
+Copyright © 2011+ HL7. FHIR specifications: DSTU2, STU3, 2022Sep R5 ballot, R5; version-specific license pages listed in KB_BATCH6_ATTRIBUTION.csv. CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/. These are paraphrases of the respective reference model, not clinical advice, not an endorsed implementation and not a declaration of constraints for a dataset. Third-party terminology and trademarks are not cleared by this review.
+
+Django Software Foundation and contributors, Django 5.2 model documentation, https://docs.djangoproject.com/en/5.2/topics/db/models/. BSD-3-Clause https://github.com/django/django/blob/stable/5.2.x/LICENSE. Factual paraphrase of recursive many-to-one documentation. No code copied. Preserve repository copyright and license notices if reproducing licensed material.
+
+The original research archive contains quarantined material. This ZIP is a private development checkpoint, not a cleared public redistribution package. Source locators and license URLs are not immutable snapshots; human claim review and independent legal review are pending.

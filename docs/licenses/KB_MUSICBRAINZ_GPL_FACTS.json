@@ -1,0 +1,210 @@
+[
+  {
+    "passage": {
+      "id": "mbz-01",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "A music track references a recording and a medium, so the same recording can appear as a track on several releases.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16",
+      "design_advice": "Keep recording attributes apart from track position attributes."
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  },
+  {
+    "passage": {
+      "id": "mbz-02",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "A release belongs to a release group, which gathers the different releases of one album.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  },
+  {
+    "passage": {
+      "id": "mbz-03",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "A medium belongs to a release and has a position and a format, for example one disc of a set.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  },
+  {
+    "passage": {
+      "id": "mbz-04",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "A track has an integer position within its medium and a separate free text track number.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  },
+  {
+    "passage": {
+      "id": "mbz-05",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "Artist credit is its own entity, and each credited artist is listed with a position, which supports ordered collaborations.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16",
+      "design_advice": "Use a junction table keyed by credit and position instead of one artist column."
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  },
+  {
+    "passage": {
+      "id": "mbz-06",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "Recording and track lengths are optional but must be greater than zero when present.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  },
+  {
+    "passage": {
+      "id": "mbz-07",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "An ISRC code is attached to a recording and follows a fixed twelve character pattern.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16",
+      "design_advice": "Keep ISRC in a child table, not as the primary key of recording."
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  },
+  {
+    "passage": {
+      "id": "mbz-08",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "An ISWC code identifies a musical work, which is modelled separately from recordings of it.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  },
+  {
+    "passage": {
+      "id": "mbz-09",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "A release is linked to labels through a separate table that also holds the catalogue number.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  },
+  {
+    "passage": {
+      "id": "mbz-12",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "Core music entities have both an internal integer id and a globally unique gid.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16",
+      "design_advice": "Expose the stable public identifier and keep the integer key for joins."
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  },
+  {
+    "passage": {
+      "id": "mbz-13",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "An artist with any end date fields filled must be flagged as ended, enforced by a check constraint.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  },
+  {
+    "passage": {
+      "id": "mbz-14",
+      "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+      "publisher": "MusicBrainz database schema",
+      "section": "Core music tables",
+      "domain": "music",
+      "text": "An artist can reference separate areas for where it is based, where it began and where it ended.",
+      "text_kind": "source_paraphrase",
+      "scope": "general_reference",
+      "reviewed_on": "2026-12-16"
+    },
+    "license": "GPL-2.0-or-later (separate schema-fact prose)",
+    "attribution": "MetaBrainz Foundation and MusicBrainz contributors",
+    "source": "https://raw.githubusercontent.com/metabrainz/musicbrainz-server/master/admin/sql/CreateTables.sql",
+    "modifications": "Factual prose; no executable SQL included"
+  }
+]
